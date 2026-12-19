@@ -84,7 +84,8 @@ div[data-baseweb="select"]>div,div[data-baseweb="input"]{border-radius:12px !imp
 div[role="radiogroup"]{gap:10px;}
 
 /* predict button */
-.stButton>button{width:100%;border:none;border-radius:16px;padding:18px 0;font-size:1.25rem;font-weight:700;letter-spacing:.02em;color:#fff;
+div.stButton,div[data-testid="stButton"]{width:100%;}
+.stButton>button{width:100%;box-sizing:border-box;border:none;border-radius:16px;padding:18px 32px;font-size:1.25rem;font-weight:700;letter-spacing:.02em;color:#fff;
  background:linear-gradient(100deg,var(--coral),#ff8f3f);box-shadow:0 16px 30px -12px rgba(255,107,74,.85);transition:all .18s ease;}
 .stButton>button:hover{transform:translateY(-3px) scale(1.01);box-shadow:0 22px 34px -12px rgba(255,107,74,.95);color:#fff;border:none;}
 .stButton>button:active{transform:translateY(0);}
@@ -93,7 +94,6 @@ div[role="radiogroup"]{gap:10px;}
 /* result tag */
 .tagcard{position:relative;margin-top:26px;background:#fff;border-radius:26px;padding:34px 34px 26px 34px;border:2px dashed #c9b99f;
  box-shadow:0 26px 50px -26px rgba(28,37,64,.6);animation:pop .55s cubic-bezier(.2,.9,.3,1.2);}
-.tagcard:before{content:"";position:absolute;left:34px;top:-16px;width:26px;height:26px;border-radius:50%;background:var(--cream);border:4px solid #c9b99f;}
 @keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97);}to{opacity:1;transform:none;}}
 .line{font-size:1.5rem;font-weight:700;color:var(--ink);margin:0 0 4px 0;}
 .line b{color:var(--coral);}
@@ -263,8 +263,8 @@ st.markdown(
     '<div class="needle">🪡</div>'
     '<svg class="thread" viewBox="0 0 520 90" preserveAspectRatio="none"><path d="M0 60 C 80 10, 140 100, 220 50 S 380 10, 520 55"/></svg>'
     '<span class="tag">Team StitchML · Project 70</span>'
-    '<h1>Will the sewing team <span>hit its plan</span> today?</h1>'
-    '<p>This app predicts what share of the daily plan a garment sewing team will complete, '
+    '<h1>Will the garment team <span>hit its plan</span> today?</h1>'
+    '<p>This app predicts what share of the daily plan a garment factory team will complete, '
     'using a K-Nearest Neighbors model trained on real factory data. Enter the team conditions and press Predict.</p>'
     '<div class="chips"><span class="chip">🧠 KNN, k = <b>9</b></span><span class="chip">📉 RMSE <b>0.127</b></span>'
     '<span class="chip">📈 R² <b>0.39</b></span><span class="chip">🏭 <b>1,197</b> team-days</span></div>'
